@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Private Drive Backup</title>
+<style>
+body{margin:0;background:#f4f7f9;color:#182d3c;font:18px/1.6 system-ui,sans-serif}
+main{max-width:670px;margin:auto;padding:clamp(24px,7vw,76px) 22px}
+header{border-top:4px solid #007662;padding-top:18px;color:#075f53;font-weight:650;font-size:16px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.15;letter-spacing:-.03em}
+h2{font-size:21px;margin:30px 0 6px}p{margin:8px 0 16px}
+a{color:#006354;text-underline-offset:4px}footer{margin-top:36px;padding-top:16px;border-top:1px solid #bfd2d5}
+</style>
+<main><header>Личное приложение для Windows</header>
+<h1>Private Drive Backup</h1>
+<p>Приложение помогает владельцу компьютера сохранять зашифрованные резервные копии на своём Google Диске и восстанавливать файлы из выбранной версии.</p>
+<h2>Как создаётся копия</h2>
+<p>Владелец выбирает папки на компьютере. Программа restic шифрует содержимое и имена файлов до передачи. Программа rclone передаёт зашифрованные данные на Google Диск.</p>
+<h2>Зачем нужен доступ к Google Диску</h2>
+<p>Приложение создаёт, читает, изменяет и удаляет файлы своего хранилища. Для этого оно запрашивает разрешение <code>drive.file</code>. Вход предназначен только для владельца.</p>
+<footer><a href="privacy.html">Политика конфиденциальности</a></footer>
+</main></html>
